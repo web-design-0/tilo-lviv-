@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #F7F3EB;
+  --color-cream: #FCF9F4;
+  --color-beige: #E8DDCD;
+  --color-sand: #D9C8B2;
+  --color-coffee: #49382D;
+  --color-espresso: #2D221B;
+  --color-olive: #343B2C;
+  --color-olive-deep: #262B20;
+  --color-sage: #777D61;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-coffee);
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Elegant calm entrance keyframes (compositor-only) */
+@keyframes tiloFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tiloBrandReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+    letter-spacing: 0.34em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    letter-spacing: 0.24em;
+  }
+}
+
+@keyframes tiloLineDraw {
+  0% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tiloHeroImage {
+  0% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-tilo-brand {
+  animation: tiloBrandReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-tilo-line {
+  transform-origin: center;
+  animation: tiloLineDraw 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both;
+}
+
+.animate-tilo-sub {
+  animation: tiloFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both;
+}
+
+.animate-tilo-hero-img {
+  animation: tiloHeroImage 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-tilo-hero-text {
+  animation: tiloFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.reveal-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Clean horizontal scrolling for Instagram Highlights */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-tilo-brand,
+  .animate-tilo-line,
+  .animate-tilo-sub,
+  .animate-tilo-hero-img,
+  .animate-tilo-hero-text {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

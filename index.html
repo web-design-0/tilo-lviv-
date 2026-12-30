@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ТІЛО — Місце відновлення у Львові | Студія масажу</title>
+<meta name="description" content="ТІЛО — студія масажу та відновлення у Львові (вул. К. Левицького, 110 та вул. І. Кокорудза, 6). Індивідуальна робота з тілом, консультація перед кожним сеансом, подарункові сертифікати та pet-friendly простір." />
+<meta property="og:title" content="ТІЛО — Місце відновлення у Львові" />
+<meta property="og:description" content="Індивідуальна робота з тілом та причиною болю без шаблонів. Дві студії у Львові, щодня 10:00–21:00." />
+<meta property="og:type" content="website" />
+<style>
+:root{--ivory:#F7F3EB;--cream:#FCF9F4;--beige:#E8DDCD;--sand:#D9C8B2;--coffee:#49382D;--espresso:#2D221B;--olive:#343B2C;--olive-d:#262B20;--sage:#777D61;--serif:"Cormorant Garamond","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;--sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--r:3px;--ease:cubic-bezier(0.16,1,0.3,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-family:var(--sans);background:var(--ivory);color:var(--coffee);scroll-behavior:smooth;scroll-padding-top:84px;-webkit-font-smoothing:antialiased}
+body{background:var(--ivory);color:var(--coffee);line-height:1.6;overflow-x:hidden}
+::selection{background:rgba(52,59,44,.2);color:var(--espresso)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit;background:none;border:none;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+.c{width:100%;max-width:1280px;margin:0 auto;padding:0 20px}
+@media(min-width:640px){.c{padding:0 32px}}
+.serif{font-family:var(--serif);font-weight:400}
+.num{font-variant-numeric:tabular-nums}
+.eye{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--sage);margin-bottom:10px}
+.eye-o{color:var(--olive)}.eye-l{color:var(--sand)}
+.sec{padding:72px 0;border-top:1px solid var(--sand)}
+@media(min-width:640px){.sec{padding:104px 0}}
+.bg-i{background:var(--ivory)}.bg-c{background:var(--cream)}.bg-b{background:var(--beige)}.bg-o{background:var(--olive);color:var(--ivory);border-top:none}.bg-e{background:var(--espresso);color:var(--beige);border-top:none}
+.h1{font:400 clamp(2.55rem,5vw,4.4rem)/1.04 var(--serif);color:var(--espresso);letter-spacing:-.01em;text-wrap:balance}
+.h2{font:400 clamp(2rem,3.5vw,3.1rem)/1.08 var(--serif);color:var(--espresso);text-wrap:balance}
+.h2-l{color:var(--ivory)}
+.h3{font:400 1.7rem/1.16 var(--serif);color:var(--espresso)}
+.lead{font-size:15px;line-height:1.7;color:var(--coffee)}
+@media(min-width:640px){.lead-lg{font-size:18px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 22px;font-size:13px;font-weight:500;border-radius:var(--r);white-space:nowrap;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease)}
+.btn-p{background:var(--olive);color:var(--ivory);border:1px solid var(--olive)}.btn-p:hover{background:var(--olive-d);border-color:var(--olive-d)}
+.btn-o{background:transparent;color:var(--espresso);border:1px solid rgba(73,56,45,.35)}.btn-o:hover{background:var(--beige);border-color:rgba(73,56,45,.6)}
+.btn-oc:hover{background:var(--cream)}
+.btn-l{background:var(--ivory);color:var(--espresso);border:1px solid var(--ivory)}.btn-l:hover{background:var(--beige)}
+.btn-s{padding:9px 16px}
+.lk{display:inline-flex;align-items:center;gap:5px;font-size:14px;font-weight:500;color:var(--olive);border-bottom:1px solid rgba(52,59,44,.45);padding-bottom:2px;white-space:nowrap;transition:border-color .2s,color .2s}.lk:hover{border-color:var(--olive);color:var(--espresso)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.col{display:flex;flex-direction:column;gap:20px}
+/* Intro */
+.intro{position:fixed;inset:0;z-index:100;background:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer;transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.intro.leave{opacity:0;transform:translateY(-20px);pointer-events:none}
+.intro.gone{display:none}
+.intro-logo{width:64px;height:64px;border-radius:50%;overflow:hidden;border:1px solid var(--sand);margin-bottom:16px;animation:fadeUp .7s var(--ease) both}
+.intro-logo img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.intro-w{font:400 clamp(3rem,8vw,4.6rem)/1 var(--serif);color:var(--espresso);letter-spacing:.24em;padding-left:.24em;animation:brandIn .85s var(--ease) forwards}
+.intro-ln{width:110px;height:1px;background:var(--sage);margin:18px auto;transform-origin:center;animation:lnIn .75s var(--ease) .18s both}
+.intro-s{font-size:13px;letter-spacing:.16em;color:rgba(73,56,45,.85);animation:fadeUp .7s var(--ease) .3s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes brandIn{from{opacity:0;transform:translateY(10px) scale(.97);letter-spacing:.34em}to{opacity:1;transform:none;letter-spacing:.24em}}
+@keyframes lnIn{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+/* Header */
+.hd{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(247,243,235,.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(217,200,178,.65);transition:background-color .25s,box-shadow .25s}
+.hd.sc{background:rgba(247,243,235,.96);border-bottom-color:var(--sand);box-shadow:0 2px 18px rgba(73,56,45,.06)}
+.hban{display:none;background:var(--olive);color:var(--ivory);font-size:12px;text-align:center;padding:8px 16px}.hban.on{display:block}
+.hd-in{height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.br{display:inline-flex;align-items:center;gap:10px;color:var(--espresso);white-space:nowrap;flex-shrink:0}
+.br-m{width:34px;height:34px;border-radius:50%;overflow:hidden;border:1px solid var(--sand);flex-shrink:0}
+.br-m img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.br-t{font:500 24px/1 var(--serif);letter-spacing:.2em}
+.nav{display:none;align-items:center;gap:18px;font-size:13px;font-weight:500}
+.nav a{position:relative;padding:4px 0;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--olive);transition:width .2s var(--ease)}
+.nav a:hover{color:var(--espresso)}.nav a:hover::after{width:100%}
+.mbtn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--sand);border-radius:var(--r);color:var(--espresso)}.mbtn:hover{background:var(--beige)}
+@media(min-width:1180px){.nav{display:flex}.mbtn{display:none}}
+/* Mobile drawer */
+.mmenu{position:fixed;inset:0;z-index:60;background:var(--ivory);color:var(--espresso);display:none;flex-direction:column;justify-content:space-between;padding:24px;overflow-y:auto}.mmenu.on{display:flex}
+.mmenu-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--sand)}
+.mnav{display:flex;flex-direction:column;padding:16px 0}
+.mnav a{font:400 27px/1.25 var(--serif);padding:11px 0;border-bottom:1px solid rgba(217,200,178,.7)}.mnav a:hover{color:var(--olive)}
+/* Hero */
+.hero{padding-top:68px;background:var(--ivory);border-bottom:1px solid var(--sand)}
+.hero-g{padding:44px 0 52px;display:grid;grid-template-columns:1fr;gap:38px;align-items:center}
+@media(min-width:1024px){.hero-g{padding:68px 0 76px;grid-template-columns:1fr 1fr;gap:54px}}
+.hero-col{display:grid;grid-template-columns:7fr 5fr;gap:14px;align-items:end;animation:fadeUp 1s var(--ease) .14s both}
+.hero-st{display:flex;flex-direction:column;gap:14px}
+.pf{overflow:hidden;border-radius:var(--r);border:1px solid var(--sand);background:var(--beige);box-shadow:0 12px 32px rgba(73,56,45,.08)}
+.pf img{width:100%;height:100%;object-fit:cover}
+.pf-flat{box-shadow:none}
+.strip{background:var(--cream);border-top:1px solid var(--sand);padding:22px 0}
+.strip-g{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.strip-g{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.strip-g{grid-template-columns:repeat(4,1fr)}}
+.st-l{font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--sage);margin-bottom:3px}
+.st-v{font-size:13px;font-weight:500;color:var(--espresso)}
+/* Layouts */
+.sh{display:flex;flex-direction:column;gap:22px;padding-bottom:32px;border-bottom:1px solid var(--sand)}
+@media(min-width:1024px){.sh{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.sh-l{border-bottom-color:rgba(247,243,235,.18)}.sh-nb{border-bottom:none}
+.sp{display:grid;grid-template-columns:1fr;gap:40px;align-items:start}
+@media(min-width:1024px){.sp{grid-template-columns:5fr 7fr;gap:56px}.sp-e{grid-template-columns:1fr 1fr;align-items:center}.sp-75{grid-template-columns:7fr 5fr;align-items:start}.sp-84{grid-template-columns:8fr 4fr;align-items:start}.stick{position:sticky;top:92px}}
+.tbar{display:inline-flex;flex-wrap:wrap;gap:5px;padding:4px;background:var(--beige);border-radius:var(--r)}
+.tscroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;border-bottom:1px solid var(--sand);scrollbar-width:none}.tscroll::-webkit-scrollbar{display:none}
+.tb{padding:8px 14px;font-size:13px;font-weight:500;border-radius:var(--r);color:var(--coffee);white-space:nowrap;flex-shrink:0;transition:background-color .2s,color .2s}.tb.on{background:var(--cream);color:var(--espresso);box-shadow:0 1px 4px rgba(73,56,45,.08)}
+.tp{padding:10px 17px;font-size:13px;font-weight:500;border-radius:var(--r);border:1px solid var(--sand);background:var(--ivory);white-space:nowrap;flex-shrink:0;transition:background-color .2s,color .2s}.tp:hover{background:var(--beige)}.tp.on{background:var(--olive);color:var(--ivory);border-color:var(--olive)}
+.gg{margin-top:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(min-width:768px){.gg{grid-template-columns:repeat(3,1fr);gap:22px}}
+@media(min-width:1024px){.gg{grid-template-columns:repeat(4,1fr);gap:24px}}
+.gi{text-align:left;width:100%}.gi .pf{aspect-ratio:4/5;box-shadow:none}.gi img{transition:transform .5s var(--ease)}.gi:hover img{transform:scale(1.035)}.gi-cap{margin-top:8px;font-size:13px}.hide{display:none!important}
+.doc{background:var(--cream);border:1px solid var(--sand);border-radius:var(--r);padding:12px;box-shadow:0 8px 22px rgba(73,56,45,.05)}
+.doc-in{background:#fff;border:1px solid rgba(217,200,178,.6);overflow:hidden;border-radius:2px}
+.cap{margin-top:7px;font-size:12px;color:rgba(73,56,45,.86)}
+.rows{border-top:1px solid var(--sand)}
+.ri{padding:22px 0;border-bottom:1px solid var(--sand);display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:baseline}
+.ri p{font-size:14px;line-height:1.65;margin-top:5px}
+.rn{font-size:13px;font-weight:600;color:var(--sage)}
+.cl{list-style:none;border-top:1px solid rgba(73,56,45,.16)}
+.cl li{padding:13px 0;border-bottom:1px solid rgba(73,56,45,.16);display:flex;align-items:flex-start;gap:11px;font-size:15px;color:var(--espresso)}
+.cm{color:var(--olive);font-weight:700}
+.pp{display:none;padding-top:38px}.pp.on{display:block}
+.pr{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--sand)}
+.pr-l{font-size:15px;font-weight:500;color:var(--espresso)}.pr-m{display:block;font-size:12px;color:rgba(73,56,45,.82);margin-top:2px}
+.pr-v{font:400 26px/1 var(--serif);color:var(--espresso);white-space:nowrap;flex-shrink:0}
+.p2{display:grid;grid-template-columns:1fr;gap:28px}@media(min-width:768px){.p2{grid-template-columns:1fr 1fr}}
+.nb{background:var(--ivory);border:1px solid var(--sand);border-radius:var(--r);padding:18px 20px;font-size:13px;line-height:1.65}
+.cc{background:var(--ivory);border:1px solid var(--sand);border-radius:var(--r);padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.g3{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:768px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.g3{grid-template-columns:repeat(3,1fr)}}
+.tc{background:var(--cream);border:1px solid var(--sand);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.tc-loc{font-size:12px;color:rgba(73,56,45,.85);border-top:1px solid rgba(217,200,178,.7);padding-top:10px;margin-top:10px}
+.tc-ex{display:none;margin-top:12px;padding-top:12px;border-top:1px solid rgba(217,200,178,.7);font-size:13px;line-height:1.6}.tc-ex p+p{margin-top:7px}.tc.exp .tc-ex{display:block}
+.cf{padding-top:12px;border-top:1px solid var(--sand);display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;font-weight:500}
+.rg{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.rg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.rg{grid-template-columns:repeat(4,1fr)}}
+.rc{background:rgba(232,221,205,.78);border:1px solid var(--sand);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;transition:background-color .2s}.rc:hover{background:var(--beige)}
+.pc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--olive);color:var(--ivory);transition:background-color .2s,transform .2s}.pc:hover{background:var(--olive-d);transform:scale(1.05)}
+.og{display:grid;grid-template-columns:1fr}
+@media(min-width:768px){.og{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.og{grid-template-columns:repeat(4,1fr)}}
+.oc{padding:28px 0;border-bottom:1px solid rgba(247,243,235,.18);display:flex;flex-direction:column;gap:12px}
+@media(min-width:768px){.oc{padding:30px 22px 30px 0}.oc:nth-child(even){padding-left:22px;padding-right:0;border-left:1px solid rgba(247,243,235,.18)}}
+@media(min-width:1024px){.oc{border-bottom:none;border-left:1px solid rgba(247,243,235,.18);padding:34px 24px}.oc:first-child{border-left:none;padding-left:0}.oc:last-child{padding-right:0}}
+.hlt{display:flex;gap:16px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}.hlt::-webkit-scrollbar{display:none}
+@media(min-width:1024px){.hlt{display:grid;grid-template-columns:repeat(6,1fr);overflow:visible}}
+.hl{flex:0 0 205px;background:var(--ivory);border:1px solid var(--sand);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}.hl:hover{border-color:var(--sage)}
+@media(min-width:1024px){.hl{flex:auto}}
+.hl-im{aspect-ratio:4/5;overflow:hidden;background:var(--beige)}.hl-im img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}.hl:hover .hl-im img{transform:scale(1.04)}
+.hl-b{padding:14px;flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.vc{background:var(--ivory);border:1px solid var(--sand);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}.vc:hover{border-color:var(--sage)}
+.vp{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--beige)}.vp img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}.vc:hover .vp img{transform:scale(1.03)}
+.vo{position:absolute;inset:0;background:linear-gradient(to top,rgba(45,34,27,.6),transparent 60%);display:flex;align-items:center;justify-content:center}
+.vpl{width:54px;height:54px;border-radius:50%;background:rgba(247,243,235,.95);color:var(--espresso);display:inline-flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.18);transition:transform .2s}.vc:hover .vpl{transform:scale(1.06)}
+.cb{background:var(--beige);border:1px solid var(--sand);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.ct{background:var(--cream);border:1px solid var(--sand);border-radius:var(--r);padding:26px 28px;display:flex;flex-direction:column;gap:16px}
+.fg{display:grid;grid-template-columns:1fr;gap:38px;padding-bottom:40px;border-bottom:1px solid rgba(247,243,235,.14)}
+@media(min-width:768px){.fg{grid-template-columns:4fr 3fr 5fr}}
+.fl{display:flex;flex-direction:column;gap:9px;font-size:14px}.fl a:hover{color:var(--ivory)}
+.fb{padding-top:26px;display:flex;flex-direction:column;gap:8px;font-size:12px;color:rgba(217,200,178,.85)}
+@media(min-width:640px){.fb{flex-direction:row;align-items:center;justify-content:space-between}}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(45,34,27,.88);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:20px}.lb.on{display:flex}
+.lb-p{max-width:520px;width:100%;background:var(--ivory);border:1px solid var(--sand);border-radius:var(--r);padding:12px}
+.lb-w{background:var(--beige);display:flex;align-items:center;justify-content:center;max-height:70vh;overflow:hidden}.lb-w img{max-height:70vh;width:auto;object-fit:contain}
+.lb-x{position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:var(--r);background:var(--ivory);color:var(--espresso);font-size:24px;display:inline-flex;align-items:center;justify-content:center}
+.rev{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.rev.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intro{display:none!important}.rev,.hero-col{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="intro" class="intro" role="presentation">
+  <div class="intro-logo"><img src="https://i.postimg.cc/ZRc8X57Q/Snimok-ekrana-2026-12-30-v-12-53-25.png" alt="ТІЛО" referrerpolicy="no-referrer"/></div>
+  <span class="intro-w">ТІЛО</span>
+  <div class="intro-ln"></div>
+  <p class="intro-s">Місце відновлення</p>
+</div>
+
+<header id="hd" class="hd">
+  <div id="hban" class="hban"><strong>Святковий графік роботи:</strong> дати будуть опубліковані після підтвердження.</div>
+  <div class="c hd-in">
+    <a href="#top" class="br"><span class="br-m"><img src="https://i.postimg.cc/ZRc8X57Q/Snimok-ekrana-2026-12-30-v-12-53-25.png" alt="ТІЛО" referrerpolicy="no-referrer"/></span><span class="br-t">ТІЛО</span></a>
+    <nav class="nav" aria-label="Основна навігація" id="desk-nav"></nav>
+    <div class="row" style="gap:8px;flex-shrink:0">
+      <a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-p btn-s">Записатися</a>
+      <button id="m-open" type="button" class="mbtn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<div id="mmenu" class="mmenu" role="dialog" aria-modal="true" aria-label="Мобільна навігація">
+  <div>
+    <div class="mmenu-top">
+      <span class="br"><span class="br-m"><img src="https://i.postimg.cc/ZRc8X57Q/Snimok-ekrana-2026-12-30-v-12-53-25.png" alt="ТІЛО" referrerpolicy="no-referrer"/></span><span class="br-t">ТІЛО</span></span>
+      <button id="m-close" type="button" class="mbtn" aria-label="Закрити меню">×</button>
+    </div>
+    <nav class="mnav" id="mob-nav"></nav>
+  </div>
+  <div class="col" style="gap:12px;padding-top:16px;border-top:1px solid var(--sand)">
+    <a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-p" style="width:100%">Записатися онлайн</a>
+    <div style="display:flex;justify-content:space-between;font-size:12px"><span>Львів · Щодня 10:00–21:00</span><a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">@tilo.lviv</a></div>
+  </div>
+</div>
+
+<main>
+<section id="top" class="hero">
+  <div class="c hero-g">
+    <div class="col" style="gap:22px">
+      <p class="eye" style="margin:0">Студія масажу та відновлення · Львів</p>
+      <h1 class="h1">ТІЛО — Місце відновлення у Львові</h1>
+      <p class="lead lead-lg" style="max-width:540px">Індивідуальна робота з тілом та причиною болю без шаблонів. Консультація та діагностика перед кожним сеансом.</p>
+      <div class="row">
+        <a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-p">Записатися онлайн ↗</a>
+        <a href="#certificates" class="btn btn-o">Обрати сертифікат ↘</a>
+      </div>
+    </div>
+    <div class="hero-col">
+      <div class="pf" style="aspect-ratio:3/4;max-height:495px"><img src="https://i.postimg.cc/0NNKr0cJ/Snimok-ekrana-2026-12-30-v-13-36-12.png" alt="Індивідуальна робота з плечовим поясом" loading="eager" referrerpolicy="no-referrer" style="object-position:top"/></div>
+      <div class="hero-st">
+        <div class="pf" style="aspect-ratio:3/4;max-height:260px"><img src="https://i.postimg.cc/255L372d/Snimok-ekrana-2026-12-30-v-13-35-20.png" alt="Зона очікування студії ТІЛО" loading="eager" referrerpolicy="no-referrer"/></div>
+        <div class="pf" style="aspect-ratio:4/4.3;max-height:218px"><img src="https://i.postimg.cc/JhhHt5Pz/Snimok-ekrana-2026-12-30-v-13-37-08.png" alt="Кабінет зі стіною з натуральних зрізів дерева" loading="eager" referrerpolicy="no-referrer"/></div>
+      </div>
+    </div>
+  </div>
+  <div class="strip"><div class="c strip-g">
+    <div><p class="st-l">Локації у Львові</p><p class="st-v">вул. К. Левицького, 110 · вул. І. Кокорудза, 6</p></div>
+    <div><p class="st-l">Графік роботи</p><p class="st-v num">Щодня 10:00–21:00</p></div>
+    <div><p class="st-l">Перед кожним сеансом</p><p class="st-v">Консультація та діагностика</p></div>
+    <div><p class="st-l">Комфорт</p><p class="st-v">Pet-friendly · душ · кава та смаколики</p></div>
+  </div></div>
+</section>
+
+<section id="about" class="sec bg-c" style="border-top:none">
+  <div class="c">
+    <div class="sh rev">
+      <div style="max-width:630px">
+        <p class="eye">Про студію</p>
+        <h2 class="h2">Атмосфера наших двох студій у реальних світлинах</h2>
+        <p class="lead" style="margin-top:12px">У «ТІЛО» немає шаблонних сценаріїв чи зайвого шуму — лише спокійні кабінети, натуральні матеріали, уважна діагностика та команда, яка постійно навчається.</p>
+      </div>
+      <div class="tbar" role="tablist" aria-label="Фільтр світлин">
+        <button type="button" class="tb on" data-gf="all" role="tab" aria-selected="true">Усі фото</button>
+        <button type="button" class="tb" data-gf="interior" role="tab" aria-selected="false">Інтер’єр</button>
+        <button type="button" class="tb" data-gf="session" role="tab" aria-selected="false">Сеанси</button>
+      </div>
+    </div>
+    <div class="gg" id="gallery"></div>
+    <div style="text-align:center;margin-top:36px"><a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" class="lk">Більше фото студії в Instagram ↗</a></div>
+  </div>
+</section>
+
+<section id="approach" class="sec bg-i">
+  <div class="c sp">
+    <div class="stick col rev" style="gap:24px">
+      <div>
+        <p class="eye">Наш підхід</p>
+        <h2 class="h2">Кожен візит починається з розмови та індивідуальної карти клієнта</h2>
+        <p class="lead" style="margin-top:14px">Ми не працюємо за універсальним сценарієм. Перед сеансом майстер проводить консультацію та оцінювання, фіксує ваші відчуття в карті клієнта й пояснює план роботи.</p>
+      </div>
+      <figure class="doc">
+        <div class="doc-in"><img src="https://i.postimg.cc/bv1HHT1R/Snimok-ekrana-2026-12-30-v-13-20-28.png" alt="Індивідуальна карта клієнта ТІЛО" loading="lazy" referrerpolicy="no-referrer" style="width:100%"/></div>
+        <figcaption class="cap">Фрагмент індивідуальної карти клієнта ТІЛО</figcaption>
+      </figure>
+      <div style="display:grid;grid-template-columns:7fr 5fr;gap:14px">
+        <figure class="doc" style="display:flex;flex-direction:column;justify-content:space-between">
+          <div class="doc-in" style="padding:8px;display:flex;align-items:center;justify-content:center;flex:1"><img src="https://i.postimg.cc/13krqTVW/Snimok-ekrana-2026-12-30-v-13-21-43.png" alt="Схема тіла" loading="lazy" referrerpolicy="no-referrer" style="max-height:170px;width:auto"/></div>
+          <figcaption class="cap">Схема тіла для зон дискомфорту</figcaption>
+        </figure>
+        <div class="pf pf-flat"><img src="https://i.postimg.cc/jjjnC4ZH/Snimok-ekrana-2026-12-30-v-13-35-25.png" alt="Сеанс у студії ТІЛО" loading="lazy" referrerpolicy="no-referrer"/></div>
+      </div>
+      <a href="https://www.instagram.com/stories/highlights/18092538122171782/" target="_blank" rel="noopener noreferrer" class="lk" style="width:fit-content">Дивитися «Підхід до роботи» в Instagram ↗</a>
+    </div>
+    <div class="rows rev" id="approach-list"></div>
+  </div>
+</section>
+
+<section class="sec bg-b">
+  <div class="c sp sp-e">
+    <div class="col rev">
+      <div>
+        <p class="eye eye-o">Комфорт клієнта</p>
+        <h2 class="h2">Ми подбали про все, щоб ви могли просто видихнути</h2>
+        <p class="lead" style="margin-top:12px">Безпечний, зрозумілий і дбайливий сервіс від першого повідомлення до чашки теплого чаю після масажу.</p>
+      </div>
+      <ul class="cl" id="comfort-list"></ul>
+    </div>
+    <div class="rev" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center">
+      <figure><div class="pf" style="aspect-ratio:1/1"><img src="https://i.postimg.cc/Cx7fFQHZ/Snimok-ekrana-2026-12-30-v-13-37-40.png" alt="Чай у френч-пресі та смаколики" loading="lazy" referrerpolicy="no-referrer"/></div><figcaption class="cap">Чай, кава та смаколики після візиту</figcaption></figure>
+      <figure><div class="pf" style="background:#fff"><img src="https://i.postimg.cc/85Ddy6HV/Snimok-ekrana-2026-12-30-v-13-10-32.png" alt="Інфографіка сервісу ТІЛО" loading="lazy" referrerpolicy="no-referrer" style="height:auto;object-fit:contain"/></div><figcaption class="cap">Душ, засоби гігієни та турбота</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="sec bg-c">
+  <div class="c">
+    <div class="sh sh-nb rev" style="padding-bottom:24px">
+      <div style="max-width:640px">
+        <p class="eye">Послуги та ціни</p>
+        <h2 class="h2">Прозорі формати та точна вартість візитів</h2>
+        <p class="lead" style="margin-top:10px">Перед кожним сеансом — коротка консультація та підбір технік під ваш стан. Усі записи здійснюються через офіційну систему онлайн-бронювання.</p>
+      </div>
+      <div class="row" style="gap:16px">
+        <a href="https://www.instagram.com/stories/highlights/18108813493931975/" target="_blank" rel="noopener noreferrer" class="lk">Прайс в Instagram ↗</a>
+        <a href="https://www.instagram.com/stories/highlights/18133720531605218/" target="_blank" rel="noopener noreferrer" class="lk" style="color:var(--coffee)">Ще один прайс ↗</a>
+      </div>
+    </div>
+    <div class="tscroll" role="tablist" aria-label="Категорії послуг" id="price-tabs"></div>
+    <div id="price-panels"></div>
+  </div>
+</section>
+
+<section id="team" class="sec bg-i">
+  <div class="c">
+    <div class="sh rev">
+      <div style="max-width:650px">
+        <p class="eye">Наші майстри</p>
+        <h2 class="h2">Команда, яка працює за єдиними стандартами</h2>
+        <p class="lead" style="margin-top:12px">Засновник студії — <strong>Олександр</strong> (фізичний терапевт з 7+ роками досвіду). Уся команда регулярно відвідує внутрішнє навчання, розбирає складні кейси клієнтів, відпрацьовує техніки та перевіряє знання.</p>
+      </div>
+      <div class="row">
+        <a href="https://xn--80aqckwfh.canva.link" target="_blank" rel="noopener noreferrer" class="btn btn-p">Познайомитися з майстрами ↗</a>
+        <a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-o">Записатися онлайн ↗</a>
+      </div>
+    </div>
+    <div class="row" style="justify-content:space-between;padding:22px 0">
+      <div class="tbar" role="tablist" aria-label="Фільтр майстрів">
+        <button type="button" class="tb on" data-tf="all" role="tab" aria-selected="true">Усі локації</button>
+        <button type="button" class="tb" data-tf="levytskoho" role="tab" aria-selected="false">К. Левицького, 110</button>
+        <button type="button" class="tb" data-tf="kokorudza" role="tab" aria-selected="false">І. Кокорудза, 6</button>
+      </div>
+      <p style="font-size:12px;color:rgba(73,56,45,.85)">Портрети та повні презентації — на <a href="https://xn--80aqckwfh.canva.link" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:var(--olive)">офіційній сторінці команди</a></p>
+    </div>
+    <div class="g3" id="team-grid"></div>
+    <div style="margin-top:68px;padding-top:52px;border-top:1px solid var(--sand)">
+      <div class="sh sh-nb rev" style="padding-bottom:28px">
+        <div><p class="eye">Відео про команду в Instagram</p><h3 class="h2" style="font-size:clamp(1.75rem,3vw,2.5rem)">Почуйте, як працюють майстри «ТІЛО»</h3></div>
+        <a href="https://xn--80aqckwfh.canva.link" target="_blank" rel="noopener noreferrer" class="lk">Дізнатися більше про команду ↗</a>
+      </div>
+      <div class="rg" id="reels-grid"></div>
+    </div>
+  </div>
+</section>
+
+<section id="certificates" class="sec bg-b">
+  <div class="c sp sp-e">
+    <div class="col rev" style="gap:14px">
+      <div class="pf" style="aspect-ratio:802/708"><img src="https://i.postimg.cc/Px4W053S/Snimok-ekrana-2026-12-30-v-12-55-12.png" alt="Подарунковий сертифікат ТІЛО" loading="lazy" referrerpolicy="no-referrer"/></div>
+      <div style="display:grid;grid-template-columns:8fr 4fr;gap:14px;align-items:center">
+        <div class="pf" style="aspect-ratio:836/706"><img src="https://i.postimg.cc/DZgrRwjL/Snimok-ekrana-2026-12-30-v-12-56-19.png" alt="Сертифікат ТІЛО в конверті" loading="lazy" referrerpolicy="no-referrer"/></div>
+        <div style="font-size:13px;line-height:1.55"><p class="serif" style="font-size:21px;color:var(--espresso);line-height:1.15;margin-bottom:5px">Естетичне пакування</p><p>Дизайнерський конверт зі стрічкою — готовий подарунок.</p></div>
+      </div>
+    </div>
+    <div class="col rev" style="gap:24px">
+      <div>
+        <p class="eye eye-o">Подарункові сертифікати</p>
+        <h2 class="h2">Подаруйте турботу про тіло</h2>
+        <p class="lead" style="margin-top:12px">Оберіть подарунковий сертифікат ТІЛО для близької людини. Сертифікат можна оформити на будь-яку суму від 500 грн, на конкретну послугу або на комплекс візитів.</p>
+      </div>
+      <div class="rows" style="border-top-color:rgba(73,56,45,.2)">
+        <div style="padding:16px 0;border-bottom:1px solid rgba(73,56,45,.2)"><h3 class="h3" style="font-size:1.5rem;margin-bottom:6px">Види сертифікатів</h3><p style="font-size:14px;line-height:1.75">— На будь-яку суму від 500 грн<br/>— На конкретну послугу<br/>— На комплекс візитів</p></div>
+        <div style="padding:16px 0;border-bottom:1px solid rgba(73,56,45,.2);display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px">
+          <div><h3 class="h3" style="font-size:1.5rem;margin-bottom:5px">Паперовий сертифікат</h3><p style="font-size:14px">Естетичне пакування, самовивіз зі студії, доставка таксі по Львову або відправлення Новою поштою.</p></div>
+          <div><h3 class="h3" style="font-size:1.5rem;margin-bottom:5px">Електронний сертифікат</h3><p style="font-size:14px">Надсилаємо у зручний месенджер. Орієнтовний час підготовки — 20 хвилин.</p></div>
+        </div>
+        <div style="padding:16px 0;border-bottom:1px solid rgba(73,56,45,.2)"><h3 class="h3" style="font-size:1.5rem;margin-bottom:5px">Умови використання</h3><p style="font-size:14px">Термін дії — 2 місяці з дати покупки. Активація за номером сертифіката через Direct, телефон або онлайн-запис.</p></div>
+      </div>
+      <div class="col" style="gap:10px">
+        <div class="row" style="gap:10px">
+          <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" class="btn btn-p">Замовити сертифікат ↗</a>
+          <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" class="btn btn-o btn-oc">Електронний сертифікат</a>
+          <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" class="btn btn-o btn-oc">Паперовий сертифікат</a>
+        </div>
+        <p style="font-size:13px">Для замовлення напишіть нам у Direct в Instagram <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:500">@tilo.lviv</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="sec bg-o">
+  <div class="c">
+    <div class="sh sh-l rev">
+      <div style="max-width:620px"><p class="eye eye-l">Акції та особливі пропозиції</p><h2 class="h2 h2-l">Програма турботи для постійних і нових гостей</h2></div>
+      <a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-l">Записатися онлайн ↗</a>
+    </div>
+    <div class="og" id="offers-grid"></div>
+    <p style="padding-top:24px;border-top:1px solid rgba(247,243,235,.18);font-size:13px;color:var(--sand);max-width:740px">Знижки можуть накопичуватися згідно з правилами студії, але не сумуються між собою та не поширюються на подарункові сертифікати. Деталі уточнюйте у адміністратора в Instagram Direct.</p>
+  </div>
+</section>
+
+<section class="sec bg-i">
+  <div class="c sp sp-e">
+    <div class="col rev">
+      <p class="eye" style="margin:0">Турбота про кожного гостя</p>
+      <h2 class="h2">ТІЛО — pet-friendly студія</h2>
+      <p class="lead">Можете прийти на сеанс разом зі своїм домашнім улюбленцем. Ми дбаємо про комфорт вас і вашого улюбленця під час візиту.</p>
+      <p style="font-size:14px">Поки ви відпочиваєте на масажі, на пухнастого гостя чекають свіжа водичка, смаколики та тепла увага команди.</p>
+      <div><a href="https://www.instagram.com/stories/highlights/18092724470476052/" target="_blank" rel="noopener noreferrer" class="btn btn-p">Більше в Instagram ↗</a></div>
+    </div>
+    <div class="rev" style="display:grid;grid-template-columns:7fr 5fr;gap:16px;align-items:center">
+      <div class="pf" style="aspect-ratio:892/672"><img src="https://i.postimg.cc/V6197CRP/Snimok-ekrana-2026-12-30-v-13-13-17.png" alt="Улюбленець у кріслі студії ТІЛО" loading="lazy" referrerpolicy="no-referrer"/></div>
+      <div class="pf" style="background:#fff"><img src="https://i.postimg.cc/43pbb5zs/Snimok-ekrana-2026-12-30-v-13-13-32.png" alt="Смаколики, свіжа водичка та увага для улюбленців" loading="lazy" referrerpolicy="no-referrer" style="height:auto;object-fit:contain"/></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-b">
+  <div class="c sp sp-e">
+    <div class="rev" style="display:grid;grid-template-columns:7fr 5fr;gap:16px;align-items:center">
+      <div class="pf" style="background:var(--cream)"><img src="https://i.postimg.cc/Pxhb6w4f/Snimok-ekrana-2026-12-30-v-13-09-44.png" alt="Смартфон із ботом TiloClub" loading="lazy" referrerpolicy="no-referrer" style="height:auto;object-fit:contain"/></div>
+      <div class="pf" style="background:var(--cream)"><img src="https://i.postimg.cc/jSp479nh/Snimok-ekrana-2026-12-30-v-13-23-31.png" alt="Telegram-бот TiloClub" loading="lazy" referrerpolicy="no-referrer" style="height:auto;object-fit:contain"/></div>
+    </div>
+    <div class="col rev">
+      <div><p class="eye eye-o">Приватний Telegram-бот для гостей</p><h2 class="h2">TiloClub — турбота після візиту</h2><p class="lead" style="margin-top:12px">Після сеансу турбота не закінчується. У закритому Telegram-боті зібрані матеріали, які допомагають підтримувати результат між візитами.</p></div>
+      <ul class="cl">
+        <li><span class="cm">✓</span><span>Персональні вправи від майстра</span></li>
+        <li><span class="cm">✓</span><span>Відеопояснення вправ</span></li>
+        <li><span class="cm">✓</span><span>Готові комплекси для всього тіла</span></li>
+        <li><span class="cm">✓</span><span>База щоденного відновлення</span></li>
+        <li><span class="cm">✓</span><span>Закриті бонуси та пропозиції</span></li>
+      </ul>
+      <div class="col" style="gap:10px">
+        <div class="row">
+          <a href="https://t.me/tilo_club_bot" target="_blank" rel="noopener noreferrer" class="btn btn-p">Перейти в TiloClub ↗</a>
+          <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" class="btn btn-o btn-oc">Написати «БОТ» у Direct</a>
+        </div>
+        <p style="font-size:13px">Щоб отримати доступ, напишіть слово <strong>«БОТ»</strong> в Instagram Direct <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">@tilo.lviv</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec bg-c">
+  <div class="c">
+    <div class="sh sh-nb rev" style="padding-bottom:28px">
+      <div><p class="eye">Instagram Highlights</p><h2 class="h2">Більше про ТІЛО в Instagram</h2></div>
+      <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" class="lk">@tilo.lviv ↗</a>
+    </div>
+    <div class="hlt" id="hl-grid"></div>
+  </div>
+</section>
+
+<section id="reviews" class="sec bg-i">
+  <div class="c">
+    <div class="sh rev">
+      <div style="max-width:630px"><p class="eye">Кейси та відгуки</p><h2 class="h2">Реальні історії гостей та життя студії</h2><p class="lead" style="margin-top:10px">Ми не вигадуємо тексти відгуків — усі реальні відгуки, відеоогляд студії та розібрані кейси доступні безпосередньо в нашому Instagram.</p></div>
+      <a href="https://www.instagram.com/stories/highlights/17999455457756292/" target="_blank" rel="noopener noreferrer" class="lk">Дивитися «Кейси» в Instagram ↗</a>
+    </div>
+    <div class="g3" style="margin-top:40px">
+      <a class="vc rev" href="https://www.instagram.com/p/DfUxT8sjMZc/?utm_source=ig_web_copy_link&amp;hvrq=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">
+        <div class="vp"><img src="https://i.postimg.cc/q776gxjK/Snimok-ekrana-2026-12-30-v-13-35-49.png" alt="Відгуки клієнтів" loading="lazy" referrerpolicy="no-referrer"/><div class="vo"><span class="vpl">▶</span></div></div>
+        <div style="padding:20px"><p class="eye" style="margin-bottom:4px">Відео в Instagram</p><h3 class="h3">Відгуки клієнтів</h3><span style="display:inline-block;margin-top:6px;font-size:13px;font-weight:500;color:var(--olive)">Переглянути відео ↗</span></div>
+      </a>
+      <a class="vc rev" href="https://www.instagram.com/p/Dew0EEKDCoU/?utm_source=ig_web_copy_link&amp;fqnt=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">
+        <div class="vp"><img src="https://i.postimg.cc/nLL9MG07/Snimok-ekrana-2026-12-30-v-13-35-45.png" alt="Відео про студію ТІЛО" loading="lazy" referrerpolicy="no-referrer"/><div class="vo"><span class="vpl">▶</span></div></div>
+        <div style="padding:20px"><p class="eye" style="margin-bottom:4px">Відео в Instagram</p><h3 class="h3">Відео про студію</h3><span style="display:inline-block;margin-top:6px;font-size:13px;font-weight:500;color:var(--olive)">Переглянути відео ↗</span></div>
+      </a>
+      <article class="cb rev">
+        <div>
+          <p class="eye eye-o">Приклад реального запиту</p>
+          <h3 class="h3" style="font-size:1.9rem;margin-bottom:12px">Робота із запитом волонтера</h3>
+          <p class="lead">У студії працювали із запитом волонтера, який звернувся через дискомфорт у шиї та попереку після тривалих фізичних навантажень. У таких випадках план сеансів і техніки підбираються індивідуально після консультації — без шаблонних обіцянок чи медичних діагнозів.</p>
+        </div>
+        <div class="col" style="gap:8px;padding-top:16px;border-top:1px solid rgba(73,56,45,.2)">
+          <a href="https://www.instagram.com/stories/highlights/17999455457756292/" target="_blank" rel="noopener noreferrer" class="lk" style="width:fit-content">Усі кейси в Instagram Highlights ↗</a>
+          <p style="font-size:12px">Більше відгуків — у профілі <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">@tilo.lviv</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" class="sec bg-c">
+  <div class="c">
+    <div class="sh rev">
+      <div><p class="eye">Контакти та локації</p><h2 class="h2">Дві студії у Львові — щодня 10:00–21:00</h2></div>
+      <a href="https://maps.app.goo.gl/NcjU6eZhPoXaGX2G8" target="_blank" rel="noopener noreferrer" class="lk">Відкрити Google Maps ↗</a>
+    </div>
+    <div class="sp sp-e" style="margin-top:40px;align-items:stretch">
+      <div class="col" style="justify-content:space-between;gap:20px">
+        <article class="ct rev">
+          <div><p class="eye" style="margin-bottom:4px">ТІЛО · Львів</p><h3 class="h3" style="font-size:1.95rem">вул. К. Левицького, 110</h3></div>
+          <div style="border-top:1px solid rgba(217,200,178,.8);padding-top:12px;font-size:14px"><p class="num" style="font-weight:500;color:var(--espresso)">Щодня 10:00–21:00</p><p style="margin-top:4px">Точні підказки щодо входу та паркування надсилаємо перед візитом.</p></div>
+          <div class="row"><a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-p btn-s">Записатися онлайн ↗</a><a href="https://maps.google.com/?q=вул.+Костя+Левицького+110+Львів" target="_blank" rel="noopener noreferrer" class="btn btn-o btn-s">Прокласти маршрут ↗</a></div>
+        </article>
+        <article class="ct rev">
+          <div><p class="eye" style="margin-bottom:4px">ТІЛО · Львів</p><h3 class="h3" style="font-size:1.95rem">вул. І. Кокорудза, 6</h3></div>
+          <div style="border-top:1px solid rgba(217,200,178,.8);padding-top:12px;font-size:14px"><p class="num" style="font-weight:500;color:var(--espresso)">Щодня 10:00–21:00</p><p style="margin-top:4px">Точні підказки щодо входу та паркування надсилаємо перед візитом.</p></div>
+          <div class="row"><a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-p btn-s">Записатися онлайн ↗</a><a href="https://maps.google.com/?q=вул.+Іллі+Кокорудза+6+Львів" target="_blank" rel="noopener noreferrer" class="btn btn-o btn-s">Прокласти маршрут ↗</a></div>
+        </article>
+        <div class="ct rev" style="background:var(--beige);flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:18px 26px">
+          <span style="font-size:14px">Запис, сертифікати та запитання у Direct:</span>
+          <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer" style="font-size:14px;font-weight:600;color:var(--espresso);border-bottom:1px solid rgba(45,34,27,.45)">instagram.com/tilo.lviv ↗</a>
+        </div>
+      </div>
+      <div class="rev" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <figure class="col" style="gap:7px"><div class="pf pf-flat" style="aspect-ratio:3/5;flex:1"><img src="https://i.postimg.cc/HLL8j9BQ/Snimok-ekrana-2026-12-30-v-13-35-38.png" alt="Фасад будівлі студії ТІЛО у Львові" loading="lazy" referrerpolicy="no-referrer"/></div><figcaption class="cap" style="margin:0">Локація студії у Львові</figcaption></figure>
+        <figure class="col" style="gap:7px"><div class="pf pf-flat" style="aspect-ratio:3/5;flex:1"><img src="https://i.postimg.cc/wBBR3Q0v/Snimok-ekrana-2026-12-30-v-13-37-18.png" alt="Лаунж-зона студії ТІЛО" loading="lazy" referrerpolicy="no-referrer"/></div><figcaption class="cap" style="margin:0">Зона відпочинку та чаювання</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-e" style="padding:64px 0 36px">
+  <div class="c">
+    <div class="fg">
+      <div class="col" style="gap:16px">
+        <a href="#top" class="br" style="color:var(--ivory)"><span class="br-m" style="width:42px;height:42px;border-color:rgba(217,200,178,.4)"><img src="https://i.postimg.cc/ZRc8X57Q/Snimok-ekrana-2026-12-30-v-12-53-25.png" alt="ТІЛО" referrerpolicy="no-referrer"/></span><span><span class="br-t" style="display:block;font-size:27px">ТІЛО</span><span style="display:block;font-size:11px;letter-spacing:.12em;color:var(--sand);margin-top:3px">Місце відновлення · Львів</span></span></a>
+        <p style="font-size:14px;color:var(--sand);max-width:300px">Індивідуальна робота з тілом та причиною болю без шаблонів. Консультація та діагностика перед кожним сеансом.</p>
+        <div><a href="https://ionline.cc/k5Yzpm4X?m=no_matter&amp;s=branch" target="_blank" rel="noopener noreferrer" class="btn btn-l btn-s">Записатися онлайн ↗</a></div>
+      </div>
+      <div><p style="font-size:12px;letter-spacing:.08em;color:rgba(217,200,178,.8);margin-bottom:12px">Навігація</p><nav class="fl" id="foot-nav"></nav></div>
+      <div class="p2" style="gap:24px;font-size:14px">
+        <div class="col" style="gap:12px">
+          <p style="font-size:12px;letter-spacing:.08em;color:rgba(217,200,178,.8)">Локації</p>
+          <div><p style="color:var(--ivory);font-weight:500">вул. К. Левицького, 110</p><p class="num" style="font-size:13px;color:var(--sand)">Щодня 10:00–21:00</p><a href="https://maps.google.com/?q=вул.+Костя+Левицького+110+Львів" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:var(--sand);text-decoration:underline">Маршрут ↗</a></div>
+          <div><p style="color:var(--ivory);font-weight:500">вул. І. Кокорудза, 6</p><p class="num" style="font-size:13px;color:var(--sand)">Щодня 10:00–21:00</p><a href="https://maps.google.com/?q=вул.+Іллі+Кокорудза+6+Львів" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:var(--sand);text-decoration:underline">Маршрут ↗</a></div>
+        </div>
+        <div class="fl">
+          <p style="font-size:12px;letter-spacing:.08em;color:rgba(217,200,178,.8);margin-bottom:3px">Офіційні ресурси</p>
+          <a href="https://www.instagram.com/tilo.lviv/" target="_blank" rel="noopener noreferrer">Instagram (@tilo.lviv) ↗</a>
+          <a href="https://xn--80aqckwfh.canva.link" target="_blank" rel="noopener noreferrer">Команда майстрів ↗</a>
+          <a href="https://t.me/tilo_club_bot" target="_blank" rel="noopener noreferrer">TiloClub у Telegram ↗</a>
+          <a href="https://maps.app.goo.gl/NcjU6eZhPoXaGX2G8" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="fb"><p>© 2026 ТІЛО — Студія масажу та відновлення у Львові.</p><p>Pet-friendly простір · Щодня 10:00–21:00</p></div>
+  </div>
+</footer>
+
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Перегляд фото">
+  <button id="lb-x" type="button" class="lb-x" aria-label="Закрити">×</button>
+  <div class="lb-p" id="lb-p">
+    <div class="lb-w"><img id="lb-img" src="" alt="" referrerpolicy="no-referrer"/></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 4px 2px"><p id="lb-cap" style="font-size:13px;font-weight:500;color:var(--espresso)"></p><a id="lb-lk" href="#" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:var(--olive);text-decoration:underline">Оригінал</a></div>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+var BOOK='https://ionline.cc/k5Yzpm4X?m=no_matter&s=branch';
+var IG='https://www.instagram.com/tilo.lviv/';
+var HOLIDAY_BANNER={enabled:false};
+if(HOLIDAY_BANNER.enabled)document.getElementById('hban').classList.add('on');
+
+var NAV=[['#about','Про студію'],['#approach','Наш підхід'],['#services','Послуги та ціни'],['#team','Майстри'],['#certificates','Сертифікати'],['#offers','Акції'],['#reviews','Відгуки'],['#contacts','Контакти']];
+var navHtml=NAV.map(function(n){return '<a href="'+n[0]+'">'+n[1]+'</a>';}).join('');
+document.getElementById('desk-nav').innerHTML=navHtml;
+document.getElementById('mob-nav').innerHTML=navHtml;
+document.getElementById('foot-nav').innerHTML=navHtml;
+
+var GALLERY=[
+  ['interior','Кабінет із теплим світлом','https://i.postimg.cc/8CCfsmtL/Snimok-ekrana-2026-12-30-v-13-35-34.png'],
+  ['session','Точна робота з тригерами','https://i.postimg.cc/fbbSkfB3/Snimok-ekrana-2026-12-30-v-13-36-18.png'],
+  ['interior','Затишна зона очікування','https://i.postimg.cc/9ffwzYJz/Snimok-ekrana-2026-12-30-v-13-36-42.png'],
+  ['session','Опрацювання шиї та плечей','https://i.postimg.cc/KYY34DJk/Snimok-ekrana-2026-12-30-v-13-36-31.png'],
+  ['session','Стрейчинг та відновлення','https://i.postimg.cc/k55RDvf5/Snimok-ekrana-2026-12-30-v-13-36-50.png'],
+  ['interior','Натуральне дерево та тиша','https://i.postimg.cc/JhhHt5Pz/Snimok-ekrana-2026-12-30-v-13-37-08.png'],
+  ['session','Приватний простір без поспіху','https://i.postimg.cc/nLL9MG07/Snimok-ekrana-2026-12-30-v-13-35-45.png'],
+  ['interior','Спокій під час релакс-сеансу','https://i.postimg.cc/R00JqLXJ/Snimok-ekrana-2026-12-30-v-13-35-56.png']
+];
+document.getElementById('gallery').innerHTML=GALLERY.map(function(g){
+  return '<button type="button" class="gi rev" data-cat="'+g[0]+'" data-src="'+g[2]+'" data-cap="'+g[1]+'"><div class="pf"><img src="'+g[2]+'" alt="'+g[1]+'" loading="lazy" referrerpolicy="no-referrer"/></div><p class="gi-cap">'+g[1]+'</p></button>';
+}).join('');
+
+var APPROACH=[
+  ['01.','Консультація','Спокійна розмова перед початком про ваш спосіб життя, навантаження та очікування від візиту.'],
+  ['02.','Індивідуальна карта клієнта','Фіксуємо запит, алергії, перенесені травми та попередні звернення для послідовної роботи.'],
+  ['03.','Схема тіла','Відмічаємо ділянки напруги та дискомфорту на анатомічній схемі спереду, збоку та зі спини.'],
+  ['04.','Зона дискомфорту','Уточнюємо, де саме виникає обмеження рухливості чи втома та що її підсилює.'],
+  ['05.','Характер та інтенсивність болю','Оцінюємо гостроту, тривалість та комфортний для вас рівень впливу.'],
+  ['06.','Пальпація','М’яко досліджуємо тонус м’язів, фасції та локальні перевантажені ділянки.'],
+  ['07.','Підбір технік','Формуємо персональну комбінацію ручних та інструментальних прийомів під конкретний стан.'],
+  ['08.','Рекомендації після сеансу','Пояснюємо план відновлення, даємо прості поради та за бажанням підключаємо TiloClub.']
+];
+document.getElementById('approach-list').innerHTML=APPROACH.map(function(a){
+  return '<article class="ri"><span class="rn num">'+a[0]+'</span><div><h3 class="h3">'+a[1]+'</h3><p>'+a[2]+'</p></div></article>';
+}).join('');
+
+var COMFORT=['Кожен етап пояснюється заздалегідь.','Нічого не робиться без згоди клієнта.','Можна обрати майстра-жінку або майстра-чоловіка.','Pet-friendly — можна прийти з улюбленцем.','Кава та смаколики у зоні очікування.','Душ і засоби гігієни для вашого комфорту.','Підказки щодо локації та паркування перед візитом.','Регулярне внутрішнє навчання команди.'];
+document.getElementById('comfort-list').innerHTML=COMFORT.map(function(t){return '<li><span class="cm">✓</span><span>'+t+'</span></li>';}).join('');
+
+function prow(l,p,m){return '<div class="pr"><div><span class="pr-l">'+l+'</span>'+(m?'<span class="pr-m">'+m+'</span>':'')+'</div><span class="pr-v num">'+p+'</span></div>';}
+var TABS=[['request','Масаж за вашим запитом'],['bodywork','Body Work'],['relax','Релакс і Баланс'],['founder','Масаж у засновника'],['complex','Комплекси візитів']];
+document.getElementById('price-tabs').innerHTML=TABS.map(function(t,i){return '<button type="button" class="tp'+(i===0?' on':'')+'" data-pt="'+t[0]+'" role="tab" aria-selected="'+(i===0)+'">'+t[1]+'</button>';}).join('');
+var bkBtn='<a href="'+BOOK+'" target="_blank" rel="noopener noreferrer" class="btn btn-p">Записатися онлайн ↗</a>';
+document.getElementById('price-panels').innerHTML=
+  '<div class="pp on" data-pp="request"><div class="sp sp-84"><div class="col" style="gap:28px"><div><h3 class="h3" style="font-size:2rem;margin-bottom:8px">Масаж за вашим запитом</h3><p class="lead">Індивідуальне поєднання технік залежно від стану вашого тіла: глибокотканинна робота, м’якотканинні техніки, спортивне відновлення, стрейчинг, робота з тригерними точками, міофасціальний реліз, блейди, вакуумні банки та перкусійний масаж.</p></div><div class="p2"><div><p class="eye" style="margin-bottom:6px">Швидкий формат</p><div class="rows">'+prow('30 хвилин','1 000 грн')+prow('45 хвилин','1 200 грн')+'</div></div><div><p class="eye" style="margin-bottom:6px">Основний формат</p><div class="rows">'+prow('60 хвилин','1 400 грн')+prow('90 хвилин','1 800 грн')+prow('120 хвилин','2 300 грн')+'</div></div></div><div><p class="eye" style="margin-bottom:6px">Додаткові опції</p><div class="rows">'+prow('Суха голка','200–400 грн','10–15 хв')+prow('Мікрострумова терапія','600 грн','10–15 хв')+prow('Compex-терапія','600 грн','30 хв')+'</div><p style="font-size:13px;margin-top:12px;color:rgba(73,56,45,.85)">Примітка: у матеріалах студії також згадані окремі послуги за ціною 1 000 грн / 45 хв — уточнити конкретний перелік можна в адміністратора або в онлайн-записі.</p></div><div>'+bkBtn+'</div></div><aside><div class="pf pf-flat" style="aspect-ratio:4/5"><img src="https://i.postimg.cc/k55RDvf5/Snimok-ekrana-2026-12-30-v-13-36-50.png" alt="Спортивне відновлення" loading="lazy" referrerpolicy="no-referrer"/></div><p style="font-size:13px;margin-top:10px">Техніки та інтенсивність завжди узгоджуються з вами.</p></aside></div></div>'+
+  '<div class="pp" data-pp="bodywork"><div class="sp sp-75"><div class="col" style="gap:24px"><div><h3 class="h3" style="font-size:2rem;margin-bottom:8px">Body Work</h3><p class="lead">Індивідуальна робота при м’язовому напруженні, дискомфорті, обмеженій рухливості та фізичному перевантаженні. Кожна сесія охоплює: консультацію, оцінку стану, пояснення плану, підбір технік, саму роботу та рекомендації для відновлення.</p></div><div class="rows">'+prow('45 хвилин','1 200 грн')+prow('60 хвилин','1 400 грн')+'</div><div class="nb"><strong style="display:block;color:var(--espresso);margin-bottom:4px">Важливо про очікування та безпеку</strong>За потреби курс візитів обговорюється індивідуально. Ми не даємо гарантій миттєвого зникнення болю та завжди рекомендуємо звернутися до лікаря при нових, сильних або незрозумілих симптомах — особливо за наявності оніміння.</div><div>'+bkBtn+'</div></div><div class="pf pf-flat" style="aspect-ratio:4/5"><img src="https://i.postimg.cc/fbbSkfB3/Snimok-ekrana-2026-12-30-v-13-36-18.png" alt="Body Work" loading="lazy" referrerpolicy="no-referrer"/></div></div></div>'+
+  '<div class="pp" data-pp="relax"><div class="sp sp-75"><div class="col" style="gap:26px"><div><h3 class="h3" style="font-size:2rem;margin-bottom:8px">Релакс і Баланс</h3><p class="lead">Сповільнення, м’який ритм та дбайливе перезавантаження. Формати релаксації включають роботу з тілом і обличчям.</p></div><div><p class="eye" style="margin-bottom:6px">Релакс-масаж (тіло та обличчя)</p><div class="rows">'+prow('60 хвилин','1 400 грн')+prow('90 хвилин','1 800 грн')+prow('120 хвилин','2 300 грн')+'</div></div><div class="p2"><div><p class="eye" style="margin-bottom:6px">Аромамасаж</p><div class="rows">'+prow('60 хвилин','1 500 грн')+prow('90 хвилин','1 900 грн')+'</div></div><div><p class="eye" style="margin-bottom:6px">Стоун-масаж</p><div class="rows">'+prow('90 хвилин','2 000 грн')+'</div></div></div><div>'+bkBtn+'</div></div><div class="pf pf-flat" style="aspect-ratio:4/5"><img src="https://i.postimg.cc/R00JqLXJ/Snimok-ekrana-2026-12-30-v-13-35-56.png" alt="Релакс і Баланс" loading="lazy" referrerpolicy="no-referrer"/></div></div></div>'+
+  '<div class="pp" data-pp="founder"><div class="sp sp-75"><div class="col" style="gap:24px"><div><p class="eye" style="margin-bottom:6px">Засновник студії · фізичний терапевт · 7+ років досвіду</p><h3 class="h3" style="font-size:2rem;margin-bottom:8px">Масаж у засновника — Олександр</h3><p class="lead">Персоналізована робота з тілом, де кожна техніка підбирається під ваші запити, цілі та реакцію організму. Олександр також проводить внутрішнє навчання й супервізію усієї команди «ТІЛО».</p></div><div class="rows">'+prow('45 хвилин','1 450 грн')+prow('60 хвилин','1 700 грн')+prow('90 хвилин','2 100 грн')+prow('120 хвилин','2 600 грн')+'</div><div>'+bkBtn+'</div></div><div class="pf pf-flat" style="aspect-ratio:4/5"><img src="https://i.postimg.cc/KYY34DJk/Snimok-ekrana-2026-12-30-v-13-36-31.png" alt="Масаж у засновника" loading="lazy" referrerpolicy="no-referrer" style="object-position:top"/></div></div></div>'+
+  '<div class="pp" data-pp="complex"><div class="p2"><article class="cc"><div class="col" style="gap:18px"><div><p class="eye" style="margin-bottom:4px">Комплекс 1</p><h3 class="h3" style="font-size:1.85rem">Одна проблемна зона та додаткові техніки</h3></div><div class="rows">'+prow('5 сеансів','5 580 грн','Знижка 7% · термін дії 1,5 місяця')+prow('10 сеансів','10 800 грн','Знижка 10% · термін дії 2,5 місяця')+'</div></div><div>'+bkBtn+'</div></article><article class="cc"><div class="col" style="gap:18px"><div><p class="eye" style="margin-bottom:4px">Комплекс 2</p><h3 class="h3" style="font-size:1.85rem">Загальний масаж та додаткові техніки</h3></div><div class="rows">'+prow('5 × 60 хвилин','6 500 грн')+prow('5 × 90 хвилин','8 370 грн')+prow('10 × 60 хвилин','12 600 грн')+prow('10 × 90 хвилин','16 200 грн')+'</div></div><div>'+bkBtn+'</div></article></div></div>';
+
+var TEAM=[
+  ['Віталій','Майстер масажу','3,5+ років практики','levytskoho','вул. К. Левицького, 110','Від м’якої до глибокої інтенсивності. Працює зі складними запитами, допомагає з м’язовим напруженням, скутістю та відновленням після навантажень.','фізична культура і спорт · класичний масаж · кінезіотейпування · курс «Метод сухої голки в роботі масажиста».','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, ПІР, спортивний та релакс-масаж.','Не працює з вагітними та дітьми.'],
+  ['Влад','Майстер масажу','4+ років практики','kokorudza','вул. І. Кокорудза, 6','Спокійна робота без поспіху та різких рухів. Інтенсивність — від м’якої до глибокої. Працює зі складними запитами.','бакалавр із фізичної терапії · базова школа масажу · семінар «Суха голка у практиці масажиста».','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, спортивний та релакс-масаж, ПІР.',''],
+  ['Рувим','Майстер масажу','3,5+ років практики','levytskoho','вул. К. Левицького, 110','Від м’якої до глибокої інтенсивності. Уважний до деталей і реакції тіла на вплив. Працює зі складними запитами.','магістр ветеринарної медицини · класичний масаж · тайський стретчинг-масаж · курс «Метод сухої голки в роботі масажиста».','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, спортивний та ПІР.','Не працює з вагітними та дітьми, не виконує релакс-масаж та масаж обличчя.'],
+  ['Тетяна','Майстриня масажу','5+ років практики','kokorudza levytskoho','вул. І. Кокорудза, 6 · вул. К. Левицького, 110','Техніки та інтенсивність підбираються під запит, оцінку руху та відчуття комфорту клієнта.','бакалавр «Логопед-реабілітолог» · мануальні та інструментальні техніки · анатомія за Томасом Маєром · біомеханіка тіла.','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, спортивний та релакс-масаж, масаж обличчя.','Не використовує суху голку.'],
+  ['Марія','Майстриня масажу','2,5+ років практики','kokorudza levytskoho','вул. І. Кокорудза, 6 · вул. К. Левицького, 110','Від м’якої до глибокої інтенсивності. Пояснює процес та узгоджує всі етапи роботи.','бакалавр «Біологія та здоров’я людини» · класичний і лімфодренажний масаж · кінезіотейпування · робота з тригерними точками.','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, спортивний та релакс-масаж.','Працює з дітьми від 7 років.'],
+  ['Каріна','Майстриня масажу','2,5+ років практики','kokorudza levytskoho','вул. І. Кокорудза, 6 · вул. К. Левицького, 110','Делікатна манера роботи. Інтенсивність — від м’якої до глибшої, з увагою до комфорту.','школа масажу Profmed · базова школа масажу · курс «Метод сухої голки в роботі масажиста».','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, спортивний та релакс-масаж.',''],
+  ['Ярослав','Майстер масажу','2,5+ років практики','kokorudza levytskoho','вул. І. Кокорудза, 6 · вул. К. Левицького, 110','Середня та глибока інтенсивність. Плавні рухи, точкова робота з тригерами, зрозумілі пояснення.','навчається в медичному університеті · базовий курс масажу · інструментальна мобілізація · курс єгипетського масажу.','м’якотканинний і глибокотканинний масаж, релізні техніки, тригерні точки, стрейчинг, спортивний та релакс-масаж.','Не використовує суху голку, не працює з вагітними та дітьми.']
+];
+document.getElementById('team-grid').innerHTML=TEAM.map(function(t){
+  return '<article class="tc rev" data-locs="'+t[3]+'"><div><p class="eye num" style="margin:0">'+t[2]+'</p><h3 class="h3" style="font-size:1.85rem;margin-top:3px">'+t[0]+'</h3><p style="font-size:13px;font-weight:500;color:var(--olive)">'+t[1]+'</p><p class="tc-loc">'+t[4]+'</p><p style="font-size:14px;line-height:1.65;margin-top:11px">'+t[5]+'</p><div class="tc-ex"><p><strong>Освіта та курси:</strong> '+t[6]+'</p><p><strong>Техніки:</strong> '+t[7]+'</p>'+(t[8]?'<p style="color:var(--olive)"><strong>Важливі нюанси:</strong> '+t[8]+'</p>':'')+'</div></div><div class="cf"><button type="button" class="t-ex">Дізнатися більше ▾</button><a href="'+BOOK+'" target="_blank" rel="noopener noreferrer" style="color:var(--olive)">Записатися ↗</a></div></article>';
+}).join('');
+
+var REELS=[
+  ['01','Знайомство з майстром','https://www.instagram.com/reel/DLp5Gyxtdx_/?utm_source=ig_web_copy_link&gwpx=NTc4MTIwNjQ2YQ=='],
+  ['02','Підхід та практика','https://www.instagram.com/reel/DNsKWszWNIJ/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ=='],
+  ['03','Спеціаліст студії','https://www.instagram.com/reel/DOBv_WWDN0d/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ=='],
+  ['04','Як проходить робота','https://www.instagram.com/reel/DOLiYgTDBMS/?utm_source=ig_web_copy_link&evlk=NTc4MTIwNjQ2YQ=='],
+  ['05','Майстер у роботі','https://www.instagram.com/reel/DUqLi7KjKrl/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ=='],
+  ['06','Особливості техніки','https://www.instagram.com/reel/DXezvCyDGbE/?utm_source=ig_web_copy_link&dmpr=NTc4MTIwNjQ2YQ=='],
+  ['07','Знайомство у студії','https://www.instagram.com/reel/DZMdkLgM0FJ/?utm_source=ig_web_copy_link&fqnt=NTc4MTIwNjQ2YQ=='],
+  ['08','Ще одна історія команди','https://www.instagram.com/reel/DdLZuSYML1E/?utm_source=ig_web_copy_link&dmpr=NTc4MTIwNjQ2YQ==']
+];
+document.getElementById('reels-grid').innerHTML=REELS.map(function(r){
+  return '<article class="rc rev"><div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="serif num" style="font-size:30px;color:var(--sage);line-height:1">'+r[0]+'</span><a class="pc" href="'+r[2]+'" target="_blank" rel="noopener noreferrer" aria-label="Відео '+r[0]+'">▶</a></div><div><p class="eye" style="margin-bottom:3px">Instagram Reel</p><h4 class="h3" style="font-size:1.42rem">'+r[1]+'</h4></div><div class="cf" style="padding-top:11px;font-size:12px"><a href="'+r[2]+'" target="_blank" rel="noopener noreferrer" style="color:var(--olive)">Переглянути відео</a><a href="'+BOOK+'" target="_blank" rel="noopener noreferrer">Записатися</a></div></article>';
+}).join('');
+
+var OFFERS=[
+  ['01.','Безкоштовно / −20%','Для військових','Безкоштовні послуги для військових, які потребують відновлення після бойових дій. Для інших категорій військових діє постійна знижка 20%.'],
+  ['02.','−15%','День народження','Знижка 15% діє протягом 3 днів до та 3 днів після вашого дня народження.'],
+  ['03.','−15% / −10%','Приведи друга','Ви отримуєте знижку 15% на наступний візит, а ваш друг — 10%. Пропозиція діє протягом 1 місяця.'],
+  ['04.','+10 хвилин','Бонус за відмітку','+10 хвилин масажу за відмітку студії у Stories після візиту. Бонус можна використати протягом 1 місяця.']
+];
+document.getElementById('offers-grid').innerHTML=OFFERS.map(function(o){
+  return '<article class="oc rev"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--sand)" class="num"><span>'+o[0]+'</span><span>'+o[1]+'</span></div><h3 class="h3" style="color:var(--ivory);font-size:1.9rem">'+o[2]+'</h3><p style="font-size:14px;line-height:1.68;color:var(--beige)">'+o[3]+'</p></article>';
+}).join('');
+
+var HL=[
+  ['Прайс','Актуальні послуги та формати','https://www.instagram.com/stories/highlights/18108813493931975/','https://i.postimg.cc/8CCfsmtL/Snimok-ekrana-2026-12-30-v-13-35-34.png'],
+  ['Кейси','Реальні запити клієнтів','https://www.instagram.com/stories/highlights/17999455457756292/','https://i.postimg.cc/fbbSkfB3/Snimok-ekrana-2026-12-30-v-13-36-18.png'],
+  ['Навчання','Внутрішня практика команди','https://www.instagram.com/stories/highlights/17958628215239152/','https://i.postimg.cc/0NNKr0cJ/Snimok-ekrana-2026-12-30-v-13-36-12.png'],
+  ['Pet-friendly','Візити з улюбленцями','https://www.instagram.com/stories/highlights/18092724470476052/','https://i.postimg.cc/V6197CRP/Snimok-ekrana-2026-12-30-v-13-13-17.png'],
+  ['Ще один прайс','Комплекси та доп. опції','https://www.instagram.com/stories/highlights/18133720531605218/','https://i.postimg.cc/JhhHt5Pz/Snimok-ekrana-2026-12-30-v-13-37-08.png'],
+  ['Підхід до роботи','Як проходить сеанс','https://www.instagram.com/stories/highlights/18092538122171782/','https://i.postimg.cc/q776gxjK/Snimok-ekrana-2026-12-30-v-13-35-49.png']
+];
+document.getElementById('hl-grid').innerHTML=HL.map(function(h){
+  return '<a class="hl rev" href="'+h[2]+'" target="_blank" rel="noopener noreferrer"><div class="hl-im"><img src="'+h[3]+'" alt="'+h[0]+'" loading="lazy" referrerpolicy="no-referrer"/></div><div class="hl-b"><div><h3 class="h3" style="font-size:1.3rem">'+h[0]+'</h3><p style="font-size:12px;margin-top:3px">'+h[1]+'</p></div><span style="font-size:11px;font-weight:600;color:var(--olive)">Переглянути в Instagram ↗</span></div></a>';
+}).join('');
+
+var intro=document.getElementById('intro'),rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function hideIntro(){if(!intro||intro.classList.contains('leave'))return;intro.classList.add('leave');setTimeout(function(){intro.classList.add('gone');},600);}
+if(rm)intro.classList.add('gone');else{intro.addEventListener('click',hideIntro);setTimeout(hideIntro,1300);}
+
+var hd=document.getElementById('hd');
+function onSc(){hd.classList.toggle('sc',window.scrollY>24);}onSc();window.addEventListener('scroll',onSc,{passive:true});
+
+var mm=document.getElementById('mmenu'),mo=document.getElementById('m-open'),mc=document.getElementById('m-close');
+function setMM(o){mm.classList.toggle('on',o);mo.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';}
+mo.addEventListener('click',function(){setMM(true);});mc.addEventListener('click',function(){setMM(false);});
+mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMM(false);});});
+
+var gbs=document.querySelectorAll('[data-gf]'),gis=document.querySelectorAll('.gi');
+gbs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-gf');gbs.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);});gis.forEach(function(i){i.classList.toggle('hide',f!=='all'&&i.getAttribute('data-cat')!==f);});});});
+
+var lb=document.getElementById('lb'),lbi=document.getElementById('lb-img'),lbc=document.getElementById('lb-cap'),lbl=document.getElementById('lb-lk');
+function closeLB(){lb.classList.remove('on');document.body.style.overflow='';}
+gis.forEach(function(i){i.addEventListener('click',function(){var s=i.getAttribute('data-src'),c=i.getAttribute('data-cap');lbi.src=s;lbi.alt=c;lbc.textContent=c;lbl.href=s;lb.classList.add('on');document.body.style.overflow='hidden';});});
+document.getElementById('lb-x').addEventListener('click',closeLB);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLB();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLB();setMM(false);}});
+
+var pbs=document.querySelectorAll('[data-pt]'),pps=document.querySelectorAll('[data-pp]');
+pbs.forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-pt');pbs.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);});pps.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-pp')===t);});});});
+
+var tbs=document.querySelectorAll('[data-tf]'),tcs=document.querySelectorAll('.tc');
+tbs.forEach(function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-tf');tbs.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);});tcs.forEach(function(c){c.classList.toggle('hide',l!=='all'&&c.getAttribute('data-locs').indexOf(l)===-1);});});});
+document.querySelectorAll('.t-ex').forEach(function(b){b.addEventListener('click',function(){var exp=b.closest('.tc').classList.toggle('exp');b.textContent=exp?'Згорнути ▴':'Дізнатися більше ▾';});});
+
+var revs=document.querySelectorAll('.rev');
+if(rm||!('IntersectionObserver' in window)){revs.forEach(function(el){el.classList.add('in');});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08,rootMargin:'0px 0px -24px 0px'});revs.forEach(function(el){io.observe(el);});}
+
+document.querySelectorAll('img').forEach(function(img){img.addEventListener('error',function(){var p=img.parentElement;if(!p||p.querySelector('.ifb'))return;img.style.display='none';var d=document.createElement('div');d.className='ifb';d.style.cssText='display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;text-align:center;min-height:130px;background:#E8DDCD;color:#49382D;width:100%;height:100%';d.innerHTML='<span style="font-family:var(--serif);font-size:22px;letter-spacing:.18em">ТІЛО</span><a href="'+IG+'" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:#343B2C;text-decoration:underline">Більше фото в Instagram</a>';p.appendChild(d);},{once:true});});
+})();
+</script>
+</body>
+</html>
